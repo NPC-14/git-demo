@@ -1,0 +1,15 @@
+#include "reg52.h"
+sbit LED = P2;
+void delay(int t)
+{
+    while(t--);
+}
+void main()
+{
+    while(1)
+	{
+		for(i=0;i<8;i++)
+		{
+			LED_PORT=~(0x01<<i);
+		}
+}
